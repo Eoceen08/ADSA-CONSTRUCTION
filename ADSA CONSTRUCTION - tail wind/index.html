@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html>
+  <script>
+    document.documentElement.classList.add('js');
+  </script>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADSA construction</title>
+    <script
+    src="https://cdn.tailwindcss.com"></script>
+ 
+  
+  
+  </head>
+  <body class="bg-white text-black dark:bg-slate-900 dark:text-white">
+    <header class="bg-slate-900 text-white sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+        <!--logo-->
+        <div class=" flex items-center gap-3">
+          <img src="IMAGES/logo.png" class="w-10 h-10" alt="logo">
+          <span class="font-bold text-yellow-400 text-lg">
+            ADSA CONSTRUCTION
+          </span>
+        </div>
+        <!--desktop menu-->
+        <nav class="hidden md:flex gap-8 uppercase text-sm">
+          <a href="#" class="hover text-yellow-400">Home</a>
+          <a href="#services" class="hover text-yellow-400">Services</a>
+          <a href="#projects" class="hover text-yellow-400">Projects</a>
+          <a href="#team" class="hover text-yellow-400">Team</a>
+          <a href="#contacts" class="hover text-yellow-400">Contacts</a>
+        </nav>
+        <!--CTA-->
+        <a href="#contact" class="hidden md:inline-block bg-yellow-400 text-black px-5 py-2 rounded-lg font-bold hover:bg-yellow-300 ">
+          Get quote
+        </a>
+        <!--mobile menu-button-->
+          <button id="menuBtn" class="md:hidden text-3xl">&#9776
+          </button>
+          <!--menu on mobile-->
+          <div id="mobileMenu" class="hidden bg-slate-800 md:hidden">
+            <nav class="flex flex-col px-6 py-4 gap-4 uppercase text-sm">
+              <a href="#" class="hover:text-yellow-400">Home</a>
+              <a href="#services" class="hover:text-yellow-400">Services</a>
+              <a href="#projects" class="hover:text-yellow-400">Projects</a>
+              <a href="#team" class="hover:text-yellow-400">Team</a>
+              <a href="#contact" class="hover:text-yellow-400">Contact</a>
+            </nav>
+          </div>
+      </div>
+    </header>
+    <!--hero section iwe-->
+    <section style="background-image: url(https://propertydnagroup.ca/wp-content/uploads/2023/09/AdobeStock_625973174-2.jpeg);" class="relative h-screen   bg-cover bg-center js:opacity-0 translate-y-10 transition-all duration-700 ease-out" data-animate>
+      <div class="absolute inset-0 bg-black/70"></div>
+      <div class="relative z-10 h-full flex items-center justify-center text-center px-6">
+        <div class="max-w-3xl text-white">
+          <h1 class="text-4xl md:text-6xl font-extrabold mb-6">
+            Building reliable Homes & Commercial Spaces</h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-8">
+              Quality construction services you can trust - on time and within budget.
+            </p>
+            <div class="flex justify-center gap-4">
+              <a href="#contact" class="bg-yellow-400 text-black px-8 rounded-lg flex items-center justify-center hover:bg-yellow-300  ">Get free quote</a>
+              <a href="#projects" class=" border border-white px-8 py-4 rounded-lg hover:bg-white hover:text-black">View Projects </a> 
+            </div>
+          </h1>
+        </div>
+      </div>
+    </section>
+    <section class="bg-slate-900 py-20 text-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-extrabold text-center text-yellow-400 mb-12"> Why choose us</h2>
+        <div class="grid md:grid-cols-4 gap-8">
+          <div class="bg-slate-800 px-6 rounded-xl">
+            <h3 class="font-bold mb-2">On-time delivery</h3>
+            <p class="text-gray-400">
+              Projects completed on schedule and within budget
+            </p>
+          </div>
+          <div class="bg-slate-800 px-6 rounded-xl">
+            <h3 class="font-bold mb-2">Eco-friendly</h3>
+            <p class="text-gray-400">
+              sustainable materials and reponsible construction
+            </p>
+          </div>
+          <div class="bg-slate-800 px-6 rounded-xl">
+            <h3 class="font-bold mb-2">personalized services</h3>
+            <p class="text-gray-400">
+              solutions tailored to every clients needs
+            </p>
+          </div>
+          <div class="bg-slate-800 px-6 rounded-xl">
+            <h3 class="font-bold mb-2">trusted team</h3>
+            <p class="text-gray-400">
+             experienced professionals you can rely on
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- services offered-->
+     <section  id="services" class="py-20 bg-gray-400 js:opacity-0 translate-y-10 transition-all duration-700 ease-out" data-animate>
+      <div class="max-w-7xl mx-auto px-6 ">
+        <h2 class=" text-3xl font-extrabold text-center mb-12">
+          Our services
+        </h2>
+        <div class="grid md:grid-cols-4 gap-6">
+          <div class="overflow-hidden rounded-xl shadow-lg group">
+            <img src="https://businesstech.co.za/news/wp-content/uploads/2017/01/Blair-Atholl-home-1024x684.jpg" class="h-64 w-full object-cover group-hover:scale-110 transition ">
+            <div class="p-4 bg-white">
+              <h3 class="font-bold text-gray-800">
+                Residential construction
+              </h3>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-xl shadow-lg group">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.8thYonAlFPMzUSpCNwWvdQAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" class="h-64 w-full object-cover group-hover:scale-110 transition ">
+            <div class="p-4 bg-white">
+              <h3 class="font-bold text-gray-800">
+                Equipment for Hire
+              </h3>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-xl shadow-lg group">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.WCbWfLUGeoWjhXrdUcJ7pAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="h-64 w-full object-cover group-hover:scale-110 transition ">
+            <div class="p-4 bg-white">
+              <h3 class="font-bold text-gray-800">
+                Renovation and Remodeling
+              </h3>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-xl shadow-lg group">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.Nq0_04XgbKLilazL7lThEQHaE6?rs=1&pid=ImgDetMain&o=7&rm=3" class="h-64 w-full object-cover group-hover:scale-110 transition ">
+            <div class="p-4 bg-white">
+              <h3 class="font-bold text-gray-800 cursor-pointer">
+                Design & Planning 
+              </h3>
+            </div>
+          </div>
+        </div>
+      </div>
+     </section>
+     <!--projects slide show
+     <section id="projects" class=" bg-slate-600 py-20 js:opacity-0 translate-y-10 transition-all duration-700 ease-out">
+      <div class="slides">
+        !-- Slide 1 -->
+        <div  id="projects" class="slide overflow-hidden rounded-xl shadow-lg group">
+          <img src="https://businesstech.co.za/news/wp-content/uploads/2017/01/Blair-Atholl-home-1024x684.jpg" class="w-full py-6 px-4 rounded-lg h-90"  alt="Residential Construction">
+          <div class="slide-content bg-slate-600 px-5 h-32 font-bold text-black">
+            <h2>Residential Construction</h2>
+            <p class="text-white py-3 pt-6 text-sm">Custom homes, villas, and townhouses built to last.</p>
+            <a href="#residential" class="bg-yellow-300  rounded-lg cursor-pointer px-2 py-2 hover:bg-yellow-400">Learn More</a>
+          </div>
+        </div>
+        <!--Slide 2 
+        <div class="slide">
+          <img src="IMAGES/Civil Construction.jpeg" alt="Commercial Construction">
+          <div class="slide-content">
+            <h2>Commercial Construction</h2>
+            <p>Offices, retail spaces, and warehouses tailored for business.</p>
+            <a href="#commercial">Learn More</a>
+          </div>
+        </div>-->
+        <!-- Slide 3 
+        <div class="slide">
+          <img src="IMAGES/bridge.jpeg" alt="Infrastructure">
+          <div class="slide-content">
+            <h2>Civil & Infrastructure</h2>
+            <p>Roads, bridges, drainage, and public utilities.</p>
+            <a href="#infrastructure">Learn More</a>
+          </div>
+        </div>-->
+        <!-- Slide 4 --
+        <div class="slide">
+          <img src="IMAGES/interior.jpeg" alt="Renovation">
+          <div class="slide-content">
+            <h2>Renovation & Remodeling</h2>
+            <p>Transforming old spaces into modern living.</p>
+            <a href="#renovation">Learn More</a>
+          </div>
+        </div>-->
+        <!-- Slide 5 
+        <div class="slide">
+          <img src="IMAGES/architecture.jpeg" alt="Design & Planning">
+          <div class="slide-content">
+            <h2>Design & Planning</h2>
+            <p>Creative designs, structural engineering, and project management.</p>
+            <a href="#design">Learn More</a>
+          </div>
+        </div>-->
+     </section>
+      <!--team-->
+      <section id="team" class=" bg-slate-800 py-20 text-white js:opacity-0 translate-y-10 transition-all duration-700 ease-out" data-animate>
+        <h2 class="text-3xl font-extrabold text-center text-yellow-400 mb-12">
+          Meet our team
+        </h2>
+        <div class=" max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+          <div class="bg-white text-black p-6 rounded-xl text-center">
+            <img src="https://m.media-amazon.com/images/S/amzn-author-media-prod/hn4cmsookjd9ont06o45v7ghs.jpg" class="w-32 h-32 rounded-full mx-auto mb-4" alt="team">
+            <h3 class="font-bold"> Edwin Kudzulani</h3>
+            <p> Lead Architect</p>
+          </div>
+          <div class="bg-white text-black p-6 rounded-xl text-center">
+            <img src="https://m.media-amazon.com/images/S/amzn-author-media-prod/hn4cmsookjd9ont06o45v7ghs.jpg" class="w-32 h-32 rounded-full mx-auto mb-4" alt="team">
+            <h3 class="font-bold"> Batson Chanza</h3>
+            <p> Project Manager</p>
+          </div>
+          <div class="bg-white text-black p-6 rounded-xl text-center">
+            <img src="https://m.media-amazon.com/images/S/amzn-author-media-prod/hn4cmsookjd9ont06o45v7ghs.jpg" class="w-32 h-32 rounded-full mx-auto mb-4" alt="team">
+            <h3 class="font-bold"> Tadala Billion</h3>
+            <p> Site supervisor</p>
+          </div>
+         
+        </div> 
+      
+       </section>
+       <section class="bg-yellow-400 py-16 text-center">
+        <h2 class=" text-3xl font-extrabold mb-4 ">
+          Ready to start your project?
+        </h2>
+        <a href="#contact" class="bg-black text-white  px-8 py-4 rounded-lg font-bold "> Contat Us Today</a>
+       </section>
+     <!--contact-->
+     <section id="Contact" class="bg-slate-900 py-20 js:opacity-0 translate-y-10 transition-all duration-700 ease-out" data-animate>
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+        <!--left-->
+        <div class="text-white">
+          <h2 class="text-3xl font-extrabold text-yellow-400 mb-6">
+            Get a free quote
+          </h2>
+          <p class=" text-gray-300 mb-6 ">
+            Tell us about your project and our team will get back to you within 24 hour.</p>
+            <div class="space-y-4 text-gray-300">
+              <p><strong class="text-white">Location: </strong> Blantyre, Malawi </p> 
+              <p><strong class="text-white">Phone: </strong> +265 999 670 415 </p> 
+              <p><strong class="text-white">Email: </strong> adsaconstruction@gmail.com </p> 
+            </div>
+        </div>
+         <!--right side-->
+         <form class="bg-white px-6 rounded-xl shadow-lg space-y-4">
+          <div>
+            <label class="block text-sm font-bold mb-2"> Full Name</label>
+            <input type="text" name="full_name" required placeholder=" Your Name" class=" text-black w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400">
+          </div>
+          <div>
+            <label class="block text-sm font-bold mb-2"> Email Address</label>
+            <input type="email" name="email" required placeholder="email@example.com" class=" text-black w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400">
+          </div>
+          <div>
+            <label class="block text-sm font-bold mb-2">Phone Number</label>
+           <!--type="tel"-->  <input type="tel" name="Phone" required placeholder="+265..." class=" text-black w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400">
+          </div>
+          <div>
+            <label class="block text-sm font-bold mb-2"> Project details</label>
+            <textarea rows="4" name="message" required placeholder=" Tell us about your project..." class=" w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400 text-black"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-yellow-400 text-black py-4 rounded-lg font-bold justify-center hover:bg-yellow-300 transition">Submit request</button>
+          <p class="text-xs text-gray-500 text-center">
+            we respect your privancy. your information will be not be shared.
+          </p>
+         </form>
+      </div>
+     </section>
+    
+     <footer class="bg-slate-900 text-white py-10 text-center">
+      <p class="text-gray-400">
+        © 2025 ADSA construction. All rights reserved.
+      </p>
+      <p class="text-gray-400">
+        designed by <strong class=""><a href="#">Eoceen graphix</a></strong>
+      </p>
+     </footer>
+         <!-- slide show script here-->
+         <script>
+          // Background slideshow for home-jpg-content
+          document.addEventListener('DOMContentLoaded', function() {
+              const homeContent = document.querySelector('.home-jpg-content');
+              const images = [
+                  'IMAGES/home.jpg',
+                  'IMAGES/home2.jpg', 
+                  'IMAGES/home3.jpg'
+              ];
+              
+              let currentImageIndex = 0;
+              
+              // Function to change background image with smooth transition
+              function changeBackground() {
+                  // Remove previous image class
+                  homeContent.classList.remove('bg-transition');
+                  
+                  // Add slight delay to ensure smooth transition
+                  setTimeout(() => {
+                      // Update background image
+                      homeContent.style.backgroundImage = `url(${images[currentImageIndex]})`;
+                      
+                      // Add transition class back
+                      setTimeout(() => {
+                          homeContent.classList.add('bg-transition');
+                      }, 50);
+                      
+                      // Move to next image (loop back to start if at end)
+                      currentImageIndex = (currentImageIndex + 1) % images.length;
+                  }, 50);
+              }
+              
+              // Set initial background
+              homeContent.style.backgroundImage = `url(${images[currentImageIndex]})`;
+              homeContent.classList.add('bg-transition');
+              
+              // Start slideshow with 6-minute interval (9000 milliseconds)
+              setInterval(changeBackground, 9000);
+              
+              console.log('Background slideshow initialized. Images will rotate every  nine seconds.');
+          });
+          const slides = document.querySelector('.slides');
+          const slideCount = document.querySelectorAll('.slide').length;
+          let index = 0;
+          
+          function showSlide(i) {
+              index = (i + slideCount) % slideCount;
+              slides.style.transform = `translateX(${-index * 100}%)`;
+          }
+          
+          const nextBtn = document.getElementById('next');
+          const prevBtn = document.getElementById('prev');
+          
+          if (nextBtn && prevBtn) {
+              nextBtn.addEventListener('click', () => showSlide(index + 1));
+              prevBtn.addEventListener('click', () => showSlide(index - 1));
+          }
+          
+          // Auto-play every 5s
+          setInterval(() => {
+              showSlide(index + 1);
+          }, 5000);
+        </script>
+     <script>
+      const menuBtn = 
+      document.getElementById("menuBtn");
+      const mobileMenu =
+      document.getElementById("mobileMenu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+     <script>
+      const animatedElements = document.querySelectorAll('[data-animate]');
+    
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.remove(
+              'opacity-0',
+              'translate-y-10'
+            );
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.2
+      });
+    
+      animatedElements.forEach(el => observer.observe(el));
+    </script>
+
+  </body>
+</html>
